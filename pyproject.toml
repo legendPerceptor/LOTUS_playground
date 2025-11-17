@@ -1,0 +1,9 @@
+[project]
+name = "lotus-playground"
+version = "0.1.0"
+description = "A toy project to use LOTUS"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "lotus-ai>=1.1.4",
+]
